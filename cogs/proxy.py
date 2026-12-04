@@ -113,3 +113,5 @@ class Proxy(commands.Cog):
 
 def setup(bot: commands.Bot):
     bot.add_cog(Proxy(bot))
+
+https://raw.githubusercontent.com/zionaube512-sudo/live-vps-proxies/main/socks5.txt
